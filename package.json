@@ -1,0 +1,16 @@
+{
+  "name": "brewbot-demo",
+  "version": "1.0.0",
+  "description": "Demo Telegram bot: coffee shop menu, cart, Telegram Stars payments, table booking, admin panel",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=.env src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "grammy": "^1.48.0"
+  }
+}
